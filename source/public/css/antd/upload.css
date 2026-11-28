@@ -1,0 +1,49 @@
+/* ==========================================================================
+   ANT DESIGN UPLOAD & DRAGGER COMPONENT OVERRIDES
+   ========================================================================== */
+
+.ant-upload-wrapper,
+.ant-upload-wrapper .ant-upload-drag {
+  width: 100% !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+}
+
+.ant-upload-wrapper .ant-upload-drag {
+  background-color: #f8fafc !important;
+  background: #f8fafc !important;
+  border: 2px dashed #cbd5e1 !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.ant-upload-wrapper .ant-upload-drag:hover {
+  border-color: #2563eb !important;
+}
+
+.ant-upload-wrapper .ant-upload-drag .ant-upload-btn {
+  padding: 24px 16px !important;
+}
+
+/* Remove stray focus outlines and pseudo-elements */
+.ant-upload-wrapper .ant-upload-drag::before,
+.ant-upload-wrapper .ant-upload-drag::after {
+  display: none !important;
+}
+
+/* ==========================================================================
+   DARK MODE OVERRIDES (.dark)
+   ========================================================================== */
+
+html.dark .ant-upload-wrapper .ant-upload-drag,
+body.dark .ant-upload-wrapper .ant-upload-drag,
+.dark .ant-upload-wrapper .ant-upload-drag {
+  background-color: #0B0F19 !important;
+  background: #0B0F19 !important;
+  border: 2px dashed #1f293d !important;
+}
+
+html.dark .ant-upload-wrapper .ant-upload-drag:hover,
+body.dark .ant-upload-wrapper .ant-upload-drag:hover,
+.dark .ant-upload-wrapper .ant-upload-drag:hover {
+  border-color: #00f2fe !important;
+}

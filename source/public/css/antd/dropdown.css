@@ -1,0 +1,61 @@
+/* ==========================================================================
+   ANT DESIGN DROPDOWN COMPONENT OVERRIDES (LIGHT & DARK MODE)
+   ========================================================================== */
+
+/* Dropdown Menu - Light Mode */
+.ant-dropdown .ant-dropdown-menu {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05) !important;
+  border-radius: 14px !important;
+  padding: 6px !important;
+}
+
+.ant-dropdown .ant-dropdown-menu-item {
+  border-radius: 8px !important;
+  color: #334155 !important;
+  padding: 8px 12px !important;
+  transition: all 0.15s ease-in-out !important;
+}
+
+.ant-dropdown .ant-dropdown-menu-item:hover,
+.ant-dropdown .ant-dropdown-menu-item-active {
+  background-color: #f1f5f9 !important;
+  color: #1d4ed8 !important;
+}
+
+.ant-dropdown .ant-dropdown-menu-item-divider {
+  background-color: #e2e8f0 !important;
+  margin: 6px 0 !important;
+}
+
+/* Dropdown Menu - Dark Mode */
+html.dark .ant-dropdown .ant-dropdown-menu,
+body.dark .ant-dropdown .ant-dropdown-menu,
+.dark .ant-dropdown .ant-dropdown-menu {
+  background-color: #111827 !important;
+  border: 1px solid #1f293d !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5) !important;
+}
+
+html.dark .ant-dropdown .ant-dropdown-menu-item,
+body.dark .ant-dropdown .ant-dropdown-menu-item,
+.dark .ant-dropdown .ant-dropdown-menu-item {
+  color: #cbd5e1 !important;
+}
+
+html.dark .ant-dropdown .ant-dropdown-menu-item:hover,
+html.dark .ant-dropdown .ant-dropdown-menu-item-active,
+body.dark .ant-dropdown .ant-dropdown-menu-item:hover,
+body.dark .ant-dropdown .ant-dropdown-menu-item-active,
+.dark .ant-dropdown .ant-dropdown-menu-item:hover,
+.dark .ant-dropdown .ant-dropdown-menu-item-active {
+  background-color: #1f293d !important;
+  color: #60a5fa !important;
+}
+
+html.dark .ant-dropdown .ant-dropdown-menu-item-divider,
+body.dark .ant-dropdown .ant-dropdown-menu-item-divider,
+.dark .ant-dropdown .ant-dropdown-menu-item-divider {
+  background-color: #1f293d !important;
+}

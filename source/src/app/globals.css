@@ -1,0 +1,59 @@
+/**
+ * Điểm vào CSS của ứng dụng Next.js App Router.
+ *
+ * Toàn bộ design token (màu, shadow, breakpoint, typography) nằm trong public/css/globals.css.
+ * GHI CHÚ BẢO TRÌ: Dark mode đã được loại bỏ hoàn toàn theo quyết định kiến trúc.
+ * Khi cần thay đổi style toàn cục, hãy chỉnh sửa tại public/css/globals.css.
+ */
+@import "../../public/css/globals.css";
+@import "../../public/css/antd/dropdown.css";
+@import "../../public/css/antd/select.css";
+@import "../../public/css/antd/upload.css";
+@import "../../public/css/header.css";
+
+/* ==========================================================================
+   GLOBAL CSS ENTRY POINT FOR NEXT.JS APP ROUTER
+   ========================================================================== */
+
+:root {
+  --background: #F3F4F6;
+  --foreground: #495261;
+}
+
+/* Custom Scrollbar Styles */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.3);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.5);
+}
+
+/* ==========================================================================
+   BROWSER AUTOFILL LIGHT MODE OVERRIDES
+   ========================================================================== */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+.ant-input:-webkit-autofill,
+.ant-input:-webkit-autofill:hover,
+.ant-input:-webkit-autofill:focus,
+.ant-input:-webkit-autofill:active {
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #0F172B !important;
+  box-shadow: 0 0 0px 1000px #ffffff inset !important;
+  -webkit-box-shadow: 0 0 0px 1000px #ffffff inset !important;
+  transition: background-color 50000s ease-in-out 0s;
+}
+

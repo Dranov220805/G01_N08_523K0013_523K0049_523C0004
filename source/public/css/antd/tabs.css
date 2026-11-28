@@ -1,0 +1,59 @@
+/* Custom Antd Tabs Styling */
+.ant-tabs {
+  font-family: inherit;
+}
+
+.ant-tabs-nav {
+  margin-bottom: 24px !important;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8) !important;
+}
+
+.dark .ant-tabs-nav {
+  border-bottom: 1px solid rgba(30, 41, 59, 0.8) !important;
+}
+
+.ant-tabs-tab {
+  padding: 10px 18px !important;
+  font-weight: 600 !important;
+  font-size: 0.875rem !important;
+  color: #64748b !important;
+  transition: all 0.25s ease-in-out !important;
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.dark .ant-tabs-tab {
+  color: #94a3b8 !important;
+}
+
+.ant-tabs-tab:hover {
+  color: #2563eb !important;
+  background-color: rgba(241, 245, 249, 0.6) !important;
+}
+
+.dark .ant-tabs-tab:hover {
+  color: #38bdf8 !important;
+  background-color: rgba(30, 41, 59, 0.6) !important;
+}
+
+.ant-tabs-tab-active {
+  color: #2563eb !important;
+  font-weight: 700 !important;
+}
+
+.dark .ant-tabs-tab-active {
+  color: #38bdf8 !important;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #2563eb !important;
+}
+
+.dark .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #38bdf8 !important;
+}
+
+.ant-tabs-ink-bar {
+  background: linear-gradient(90deg, #2563eb, #06b6d4) !important;
+  height: 3px !important;
+  border-radius: 3px !important;
+}

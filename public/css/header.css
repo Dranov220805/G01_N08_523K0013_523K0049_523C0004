@@ -1,0 +1,122 @@
+/* ==========================================================================
+   APP HEADER STYLING — BALANCED & SPACIOUS TRANSLUCENT NAVIGATION
+   ========================================================================== */
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  flex-shrink: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: all 200ms ease-out;
+}
+
+/* 1. Unscrolled Top State (Spacious & Balanced) */
+.app-header-unscrolled {
+  height: 76px;
+  min-height: 76px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.7);
+  box-shadow: none;
+}
+
+.dark .app-header-unscrolled {
+  background-color: rgba(15, 23, 42, 0.85);
+  border-bottom-color: rgba(30, 41, 59, 0.7);
+}
+
+@media (min-width: 640px) {
+  .app-header-unscrolled {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+/* 2. Scrolled Subtle State */
+.app-header-scrolled {
+  height: 70px;
+  min-height: 70px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid rgba(203, 213, 225, 0.9);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.dark .app-header-scrolled {
+  background-color: rgba(15, 23, 42, 0.95);
+  border-bottom-color: rgba(30, 41, 59, 0.9);
+  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 640px) {
+  .app-header-scrolled {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+/* 3. Ant Design Tab Link Styling */
+.header-nav-tab {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color 200ms ease-out;
+}
+
+.header-nav-tab-active {
+  color: #2563eb;
+  font-weight: 800;
+}
+
+.dark .header-nav-tab-active {
+  color: #22d3ee;
+}
+
+.header-nav-tab-inactive {
+  color: #64748b;
+  font-weight: 600;
+}
+
+.dark .header-nav-tab-inactive {
+  color: #94a3b8;
+}
+
+.header-nav-tab-inactive:hover {
+  color: #2563eb;
+}
+
+.dark .header-nav-tab-inactive:hover {
+  color: #22d3ee;
+}
+
+/* 4. Active Tab Underline Indicator */
+.header-nav-indicator {
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  width: 100%;
+  height: 2.5px;
+  border-radius: 9999px;
+  background-color: #2563eb;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
+  transition: all 200ms ease-out;
+}
+
+.dark .header-nav-indicator {
+  background-color: #22d3ee;
+  box-shadow: 0 0 8px rgba(0, 242, 254, 0.5);
+}

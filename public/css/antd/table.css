@@ -1,0 +1,109 @@
+.antd-custom-table .ant-table-thead > tr > th {
+  font-size: 14px;
+  padding: 8px !important;
+  background-color: #f4f7fe;
+  font-weight: 600;
+}
+
+.antd-custom-table .ant-table-thead > tr > th:first-child {
+  text-align: left;
+  padding-left: 20px !important;
+}
+
+[dir="rtl"] .antd-custom-table .ant-table-thead > tr > th:first-child {
+  text-align: right;
+  padding-left: 0;
+  padding-right: 20px;
+}
+
+.antd-custom-table .ant-table-thead > tr > th:last-child {
+  padding-right: 20px;
+}
+
+[dir="rtl"] .antd-custom-table .ant-table-thead > tr > th:last-child {
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+.antd-custom-table .ant-table-thead > tr > th[colspan="5"] {
+  padding: 0 !important;
+}
+.antd-custom-table .ant-table-measure-row {
+  display: none;
+}
+.antd-custom-table .ant-table-tbody > tr > td {
+  padding: 8px !important;
+}
+
+.antd-custom-table .ant-table-tbody > tr > td:first-child {
+  text-align: left;
+  padding-left: 20px !important;
+}
+
+[dir="rtl"] .antd-custom-table .ant-table-tbody > tr > td:first-child {
+  text-align: right;
+  padding-left: 0;
+  padding-right: 20px;
+}
+
+.antd-custom-table .ant-table-tbody > tr > td:last-child {
+  padding-right: 20px !important;
+}
+
+[dir="rtl"] .antd-custom-table .ant-table-tbody > tr > td:last-child {
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+.antd-custom-table .ant-table-tbody > tr > td a {
+  color: #0691d8 !important;
+}
+
+/* General table cells */
+.ant-table-cell {
+  height: 41px !important;
+}
+
+.ant-table-cell-ellipsis a {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   ANT DESIGN TABLE DARK MODE OVERRIDES (FIX HARDCODED WHITE BACKGROUND)
+   ========================================================================== */
+.dark .ant-table,
+.dark .ant-table-wrapper,
+.dark .ant-table-container,
+.dark .ant-table-content {
+  background: #111827 !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .ant-table-thead > tr > th,
+.dark .ant-table-thead > tr > td {
+  background: #1f293d !important;
+  color: #94a3b8 !important;
+  border-bottom: 1px solid #374151 !important;
+}
+
+.dark .ant-table-tbody > tr > td {
+  background: #111827 !important;
+  color: #cbd5e1 !important;
+  border-bottom: 1px solid #1f293d !important;
+}
+
+.dark .ant-table-tbody > tr:hover > td {
+  background: #1e293b !important;
+}
+
+.dark .ant-table-placeholder,
+.dark .ant-table-expanded-row {
+  background: #111827 !important;
+  color: #94a3b8 !important;
+}
+
+.dark .ant-empty-description {
+  color: #94a3b8 !important;
+}

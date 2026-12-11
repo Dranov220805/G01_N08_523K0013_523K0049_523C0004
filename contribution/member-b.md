@@ -3,7 +3,7 @@
 - **Course:** Introduction to Information Security (Academic Year 2026 – 2027)
 - **Class / Group:** `G01` — Group `N08`
 - **Student ID:** `523K0049`
-- **Full Name:** Lê Minh Quân
+- **Full Name:** *[Insert Student B Full Name]*
 - **Primary Responsibility:** Authentication, authorization, and implementation
 
 ---
